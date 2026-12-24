@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="120" cy="140" r="150" fill="#a78bfa" opacity="0.25"/>
+  <circle cx="680" cy="470" r="170" fill="#22d3ee" opacity="0.2"/>
+  <text x="400" y="285" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff" text-anchor="middle">SIRT College Hackathon</text>
+  <text x="400" y="345" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#ddd6fe" text-anchor="middle">6-Hour Hackathon · Bhopal</text>
+</svg>

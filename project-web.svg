@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0e7490"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="660" cy="130" r="150" fill="#38bdf8" opacity="0.25"/>
+  <circle cx="140" cy="480" r="170" fill="#2dd4bf" opacity="0.2"/>
+  <text x="400" y="285" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff" text-anchor="middle">Technical Meetups</text>
+  <text x="400" y="345" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#a5f3fc" text-anchor="middle">&amp; Workshops</text>
+</svg>
